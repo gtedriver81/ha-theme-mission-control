@@ -1,0 +1,183 @@
+# Mission Control – dark space theme for Home Assistant
+# Night Earth on black, graphite glass cards, indigo / orange accents, Barlow font.
+# Background: NASA "Black Marble - Americas" (GSFC_20171208_Archive_e001587, public domain).
+# Needs: /local/mission-control/background.jpg, the font stylesheet
+# /local/mission-control/mission-control.css as a dashboard resource (type css),
+# and card-mod (HACS) for the glass blur. Without card-mod the cards are just translucent.
+
+Mission Control:
+  card-mod-theme: Mission Control
+
+  # ---------- Font (one family everywhere) ----------
+  mission-control-font: "Barlow, 'DIN Alternate', Roboto, Noto, sans-serif"
+  primary-font-family: "var(--mission-control-font)"
+  paper-font-common-base_-_font-family: "var(--mission-control-font)"
+  paper-font-common-code_-_font-family: "ui-monospace, 'JetBrains Mono', monospace"
+  ha-font-family-body: "var(--mission-control-font)"
+  ha-font-family-heading: "var(--mission-control-font)"
+  ha-font-family-longform: "var(--mission-control-font)"
+  ha-card-header-font-family: "var(--mission-control-font)"
+  md-ref-typeface-brand: "var(--mission-control-font)"
+  md-ref-typeface-plain: "var(--mission-control-font)"
+  mdc-typography-font-family: "var(--mission-control-font)"
+  mdc-typography-headline6-font-family: "var(--mission-control-font)"
+  mdc-typography-subtitle1-font-family: "var(--mission-control-font)"
+  mdc-typography-subtitle2-font-family: "var(--mission-control-font)"
+  mdc-typography-body1-font-family: "var(--mission-control-font)"
+  mdc-typography-body2-font-family: "var(--mission-control-font)"
+  mdc-typography-caption-font-family: "var(--mission-control-font)"
+  mdc-typography-button-font-family: "var(--mission-control-font)"
+  mdc-typography-overline-font-family: "var(--mission-control-font)"
+  ha-card-header-font-size: "18px"
+  ha-card-header-color: "#f2f3f7"
+
+  # ---------- Core colours ----------
+  primary-color: "#6c7bff"            # indigo
+  rgb-primary-color: "108, 123, 255"
+  dark-primary-color: "#4f5cd6"
+  light-primary-color: "#a9b2ff"
+  accent-color: "#ffa552"             # orange (city lights)
+  rgb-accent-color: "255, 165, 82"
+  mission-control-orange: "#ffa552"
+  text-primary-color: "#ffffff"
+  rgb-text-primary-color: "255, 255, 255"
+  text-accent-color: "#1a0d00"
+
+  primary-text-color: "#f2f3f7"
+  rgb-primary-text-color: "242, 243, 247"
+  secondary-text-color: "#8b8fa3"
+  rgb-secondary-text-color: "139, 143, 163"
+  disabled-text-color: "#555867"
+  disabled-color: "#555867"
+
+  primary-background-color: "#000000"
+  rgb-primary-background-color: "0, 0, 0"
+  secondary-background-color: "#101116"
+  divider-color: "rgba(255, 255, 255, 0.08)"
+  outline-color: "rgba(255, 255, 255, 0.14)"
+  outline-hover-color: "rgba(255, 255, 255, 0.28)"
+
+  error-color: "#ff5d6c"
+  warning-color: "#ffa552"
+  success-color: "#6ef0a5"
+  info-color: "#6c7bff"
+
+  # ---------- Background ----------
+  lovelace-background: 'center / cover no-repeat fixed url("/local/mission-control/background.jpg?v=3"), #000000'
+
+  # ---------- Header & sidebar ----------
+  app-header-background-color: "rgba(0, 0, 0, 0.55)"
+  app-header-text-color: "#f2f3f7"
+  app-header-selection-bar-color: "#ffa552"
+  app-header-edit-background-color: "#101116"
+  app-header-edit-text-color: "#f2f3f7"
+  app-theme-color: "#000000"
+  sidebar-background-color: "rgba(10, 10, 14, 0.94)"
+  sidebar-text-color: "#b9bccb"
+  sidebar-icon-color: "#6f7385"
+  sidebar-selected-text-color: "#f2f3f7"
+  sidebar-selected-icon-color: "#ffa552"
+  sidebar-menu-button-text-color: "#f2f3f7"
+
+  # ---------- Cards (graphite glass) ----------
+  ha-card-background: "rgba(26, 27, 34, 0.72)"
+  card-background-color: "rgba(22, 23, 29, 0.97)"   # menus, popups: nearly opaque so text stays readable
+  rgb-card-background-color: "22, 23, 29"
+  ha-card-border-color: "rgba(255, 255, 255, 0.08)"
+  ha-card-border-width: "1px"
+  ha-card-border-radius: "18px"
+  ha-card-box-shadow: "0 8px 30px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.05)"
+  mission-control-glass-blur: "blur(18px) saturate(1.1)"
+
+  # ---------- Dialogs ----------
+  mdc-theme-surface: "#16171d"
+  ha-dialog-surface-background: "#16171d"
+  dialog-box-shadow: "0 24px 64px rgba(0, 0, 0, 0.7)"
+  mdc-dialog-scrim-color: "rgba(0, 0, 0, 0.65)"
+
+  # ---------- States ----------
+  state-icon-color: "#8b8fa3"
+  rgb-state-icon-color: "139, 143, 163"
+  state-active-color: "#6c7bff"
+  state-icon-active-color: "#6c7bff"
+  state-light-active-color: "#ffa552"
+  state-switch-active-color: "#ffa552"
+  state-input_boolean-active-color: "#ffa552"
+  state-climate-heat-color: "#ffa552"
+  state-climate-cool-color: "#6c7bff"
+  state-unavailable-color: "#555867"
+  paper-item-icon-color: "#8b8fa3"
+  paper-item-icon-active-color: "#6c7bff"
+
+  # ---------- Controls ----------
+  switch-checked-color: "#ffa552"
+  switch-checked-button-color: "#f2f3f7"
+  switch-checked-track-color: "#ffa552"
+  switch-unchecked-button-color: "#8b8fa3"
+  switch-unchecked-track-color: "rgba(255, 255, 255, 0.18)"
+  slider-color: "#6c7bff"
+  slider-bar-color: "rgba(255, 255, 255, 0.14)"
+  input-fill-color: "rgba(255, 255, 255, 0.05)"
+  mdc-text-field-fill-color: "rgba(255, 255, 255, 0.05)"
+  input-ink-color: "#f2f3f7"
+  input-label-ink-color: "#8b8fa3"
+  input-idle-line-color: "rgba(255, 255, 255, 0.18)"
+  input-hover-line-color: "rgba(255, 255, 255, 0.35)"
+  mdc-select-fill-color: "rgba(255, 255, 255, 0.05)"
+  mdc-theme-primary: "#6c7bff"
+  mdc-theme-secondary: "#ffa552"
+  mdc-theme-on-primary: "#ffffff"
+  mdc-theme-text-primary-on-background: "#f2f3f7"
+  mdc-checkbox-unchecked-color: "#8b8fa3"
+  mdc-radio-unchecked-color: "#8b8fa3"
+
+  # ---------- Tables, code, misc ----------
+  data-table-background-color: "transparent"
+  table-row-background-color: "transparent"
+  table-row-alternative-background-color: "rgba(255, 255, 255, 0.03)"
+  code-editor-background-color: "#0b0c10"
+  markdown-code-background-color: "rgba(255, 255, 255, 0.06)"
+  scrollbar-thumb-color: "rgba(255, 255, 255, 0.18)"
+  history-unknown-color: "#2e3039"
+  label-badge-background-color: "rgba(26, 27, 34, 0.72)"
+  label-badge-text-color: "#f2f3f7"
+  label-badge-red: "#ff5d6c"
+  label-badge-blue: "#6c7bff"
+  label-badge-green: "#6ef0a5"
+  label-badge-yellow: "#ffa552"
+
+  # ---------- card-mod: frosted glass ----------
+  # The blur sits on a ::before layer, not on ha-card itself: a backdrop-filter on the
+  # card would trap fixed-position dropdown menus inside the card.
+  card-mod-card: |
+    ha-card {
+      position: relative;
+      isolation: isolate;
+      transition: border-color 0.25s ease;
+    }
+    ha-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      backdrop-filter: var(--mission-control-glass-blur);
+      -webkit-backdrop-filter: var(--mission-control-glass-blur);
+      background: linear-gradient(160deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0) 40%);
+      z-index: -1;
+      pointer-events: none;
+    }
+    ha-card:hover {
+      border-color: rgba(255, 255, 255, 0.16);
+    }
+    .card-header {
+      font-weight: 600;
+    }
+    /* heading cards stay without a surface */
+    :host(hui-heading-card) ha-card {
+      background: none !important;
+      border: none !important;
+      box-shadow: none !important;
+    }
+    :host(hui-heading-card) ha-card::before {
+      content: none;
+    }
