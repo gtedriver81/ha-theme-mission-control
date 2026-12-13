@@ -181,3 +181,23 @@ Mission Control:
     :host(hui-heading-card) ha-card::before {
       content: none;
     }
+
+  # ---------- Dark mode ----------
+  # Declaring a dark mode makes HA use its dark semantic palette (--ha-color-*) for newer
+  # controls (inputs, pickers, Web Awesome components); without it they stay light.
+  modes:
+    dark:
+      ha-color-form-background: "#1c1d24"
+      ha-color-form-background-hover: "#24252e"
+      ha-color-form-background-disabled: "#15161b"
+      ha-color-surface-default: "#16171d"
+      ha-color-surface-low: "#101116"
+      ha-color-surface-lower: "#000000"
+      ha-color-text-primary: "#f2f3f7"
+      ha-color-text-secondary: "#8b8fa3"
+      ha-color-border-neutral-quiet: "rgba(255, 255, 255, 0.10)"
+      ha-color-border-neutral-normal: "rgba(255, 255, 255, 0.22)"
+      ha-color-border-neutral-loud: "rgba(255, 255, 255, 0.40)"
+      wa-form-control-background-color: "#1c1d24"
+      wa-form-control-value-color: "#f2f3f7"
+      wa-form-control-placeholder-color: "#8b8fa3"
